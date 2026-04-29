@@ -1,0 +1,1 @@
+Here, you will find guidance regarding the development of Frends Community Tasks.
