@@ -1,0 +1,5 @@
+- Each solution should contain the code for only one task (and its corresponding tests). If you want to create multiple related tasks, please create separate solutions within a single repository. Tasks should remain independent of one another.
+- To align with current Frends standards, please refer to the most recently updated tasks at https://github.com/FrendsPlatform.
+- You can use the Frends Task Template to create a new task: https://github.com/FrendsPlatform/FrendsTasks/tree/main/FrendsTaskTemplate.
+- If you want to follow Frends coding standards, you can use our Analyzers: https://github.com/FrendsPlatform/FrendsTasks/tree/main/FrendsTaskAnalyzers.
+- Frends.Tasks.Attributes are deprecated; do not use them.
