@@ -1,0 +1,3 @@
+Task are added to the Azure NuGet feed You can view the list of uploaded packages at: https://feeds.dev.azure.com/frends-platform/frends-tasks/_apis/packaging/Feeds/community-main/packages
+
+GitHub Actions are used to build task on every push and to release it to a specific feed (main or test). For current workflow examples, see: https://github.com/CommunityHiQ/Instructions/tree/master/.github/workflows
